@@ -1,0 +1,4 @@
+interface:
+  display_name: "396 数学真题风格模拟卷"
+  short_description: "按六年真题风格新编35道五选一数学题，题卷在前，答案与解析在后"
+  default_prompt: "请使用 $econ396-math-mock 给我出一套新的396数学基础模拟卷，附答案和逐题解析。"
